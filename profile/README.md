@@ -7,9 +7,9 @@
   </picture>
 </a>
 
-<br><br>
+<br>
 
-[![GitHub stars](https://img.shields.io/github/stars/betterrewards/betterrewards?style=flat&label=Star&logo=github&labelColor=0A0A0B&color=3F3F46)](https://github.com/betterrewards/betterrewards)
+[![Star on GitHub](https://img.shields.io/badge/Star_on_GitHub-0A0A0B?style=flat&logo=github)](https://github.com/betterrewards/betterrewards)
 [![CI](https://img.shields.io/github/actions/workflow/status/betterrewards/betterrewards/ci.yml?branch=main&style=flat&label=CI&labelColor=0A0A0B)](https://github.com/betterrewards/betterrewards/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-3F3F46?style=flat&labelColor=0A0A0B)](https://github.com/betterrewards/betterrewards/blob/main/LICENSE)
 
@@ -30,7 +30,7 @@ partner behind the sale, works out the commission and gets it ready to pay.
 
 ## Get started
 
-| | |
+| Where | How |
 |---|---|
 | ☁️ **Let us host it** | [Create your program](https://betterrewards.network) and skip the servers. |
 | 🐳 **Docker** | Everything on [your own server](https://betterrewards.network/docs/deploy-docker). |
@@ -39,7 +39,7 @@ partner behind the sale, works out the commission and gets it ready to pay.
 
 ## Repositories
 
-| | |
+| Repository | What is inside |
 |---|---|
 | [**betterrewards**](https://github.com/betterrewards/betterrewards) | The app: owner console, partner portal, tracking, commissions, payouts and the Expo SDK. |
 | [**betterrewards-samples**](https://github.com/betterrewards/betterrewards-samples) | Small Next.js and Expo apps, one for each payment provider. |
