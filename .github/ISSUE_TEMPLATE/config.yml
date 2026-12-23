@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question
+    url: https://github.com/betterrewards/betterrewards/discussions
+    about: Ask how something works, or get help with your setup.
+  - name: Security problem
+    url: https://github.com/betterrewards/betterrewards/blob/main/SECURITY.md
+    about: Please report it privately.
+  - name: Documentation
+    url: https://betterrewards.network/docs
+    about: Guides for setup, payment providers, tracking and payouts.

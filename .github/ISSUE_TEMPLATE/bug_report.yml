@@ -1,0 +1,44 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please remove API keys, emails and other private data from logs and screenshots.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it ourselves?
+      placeholder: |
+        1. Open …
+        2. Click …
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it run?
+      options: [Docker, Vercel, Cloudflare, Hosted by betterrewards.network, Local development, A sample app]
+    validations:
+      required: true
+  - type: dropdown
+    id: provider
+    attributes:
+      label: Payment provider
+      options: [Not related, Stripe, Paddle, Polar, Creem, Dodo Payments, App Store, Google Play, RevenueCat]
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      render: shell
