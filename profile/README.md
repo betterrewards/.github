@@ -19,8 +19,9 @@
 
 ## Let people who love your product earn from it
 
-Creators, customers and friends share a link or a code. When someone buys, Better Rewards finds the
-partner behind the sale, works out the commission and gets it ready to pay.
+BetterRewards is open-source affiliate software for SaaS and mobile apps. Creators, customers and
+friends share a link or a code. When someone buys, it finds the partner behind the sale, works out
+the commission and gets it ready to pay.
 
 | 🔗 Track | 💸 Pay | 🔒 Own |
 |---|---|---|
